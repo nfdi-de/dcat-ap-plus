@@ -30,7 +30,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "0.1.0rc5.post3.dev0+9c7d86ae"
+version = "0.1.0rc5.post10.dev0+b57b7dd1"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -66,7 +66,7 @@ class LinkMLMeta(RootModel):
         return key in self.root
 
 
-linkml_meta = LinkMLMeta({'default_prefix': 'dcatap_plus',
+linkml_meta = LinkMLMeta({'default_prefix': 'dp',
      'default_range': 'string',
      'description': 'This metadata schema is an extension of the DCAT Application '
                     'Profile for Providing Links to Use-case Specific Context. It '
@@ -102,10 +102,10 @@ linkml_meta = LinkMLMeta({'default_prefix': 'dcatap_plus',
                            'prefix_reference': 'http://www.w3.org/ns/dcat#'},
                   'dcatap': {'prefix_prefix': 'dcatap',
                              'prefix_reference': 'http://data.europa.eu/r5r/'},
-                  'dcatap_plus': {'prefix_prefix': 'dcatap_plus',
-                                  'prefix_reference': 'https://w3id.org/nfdi-de/dcat-ap-plus/'},
                   'dcterms': {'prefix_prefix': 'dcterms',
                               'prefix_reference': 'http://purl.org/dc/terms/'},
+                  'dp': {'prefix_prefix': 'dp',
+                         'prefix_reference': 'https://w3id.org/nfdi-de/dcat-ap-plus/'},
                   'eli': {'prefix_prefix': 'eli',
                           'prefix_reference': 'http://data.europa.eu/eli/ontology#'},
                   'epos': {'prefix_prefix': 'epos',
@@ -113,7 +113,7 @@ linkml_meta = LinkMLMeta({'default_prefix': 'dcatap_plus',
                   'foaf': {'prefix_prefix': 'foaf',
                            'prefix_reference': 'http://xmlns.com/foaf/0.1/'},
                   'iana.mediatype': {'prefix_prefix': 'iana.mediatype',
-                                     'prefix_reference': 'https://www.iana.org/assignments/'},
+                                     'prefix_reference': 'https://www.iana.org/assignments/media-types/'},
                   'linkml': {'prefix_prefix': 'linkml',
                              'prefix_reference': 'https://w3id.org/linkml/'},
                   'locn': {'prefix_prefix': 'locn',

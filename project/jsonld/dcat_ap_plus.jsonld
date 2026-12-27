@@ -12,7 +12,7 @@
     "https://gitlab.com/opensourcelab/scientificdata/scidats/-/blob/feature/linkml-schemata/schemata/metadata_model_scidats_dcat_ap.yaml?ref_type=heads"
   ],
   "id": "https://w3id.org/nfdi-de/dcat-ap-plus",
-  "version": "0.1.0rc5.post3.dev0+9c7d86ae",
+  "version": "0.1.0rc5.post10.dev0+b57b7dd1",
   "imports": [
     "linkml:types"
   ],
@@ -96,7 +96,7 @@
     },
     {
       "prefix_prefix": "iana.mediatype",
-      "prefix_reference": "https://www.iana.org/assignments/"
+      "prefix_reference": "https://www.iana.org/assignments/media-types/"
     },
     {
       "prefix_prefix": "epos",
@@ -107,7 +107,7 @@
       "prefix_reference": "http://schema.org/"
     },
     {
-      "prefix_prefix": "dcatap_plus",
+      "prefix_prefix": "dp",
       "prefix_reference": "https://w3id.org/nfdi-de/dcat-ap-plus/"
     },
     {
@@ -143,7 +143,7 @@
       "prefix_reference": "http://qudt.org/schema/qudt/"
     }
   ],
-  "default_prefix": "dcatap_plus",
+  "default_prefix": "dp",
   "default_range": "string",
   "subsets": [
     {
@@ -586,7 +586,7 @@
       "name": "TopLevelMediaTypes",
       "definition_uri": "https://w3id.org/nfdi-de/dcat-ap-plus/TopLevelMediaTypes",
       "from_schema": "https://w3id.org/nfdi-de/dcat-ap-plus",
-      "enum_uri": "iana:top-level-media-types",
+      "enum_uri": "https://www.iana.org/assignments/top-level-media-types",
       "permissible_values": [
         {
           "text": "application"
@@ -7770,8 +7770,8 @@
   ],
   "metamodel_version": "1.12.0",
   "source_file": "dcat_ap_plus.yaml",
-  "source_file_date": "2026-10-19T14:19:15",
-  "source_file_size": 86822,
+  "source_file_date": "2026-12-27T15:12:00",
+  "source_file_size": 86845,
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/dcat_ap_plus.context.jsonld",
