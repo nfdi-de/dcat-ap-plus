@@ -21,7 +21,7 @@ see_also:
 - https://github.com/HendrikBorgelt/DCAT-ap_as_LinkML_template/blob/main/src/dcatlinkml/schema/dcatlinkml.yaml
 - https://gitlab.com/opensourcelab/scientificdata/scidats/-/blob/feature/linkml-schemata/schemata/metadata_model_scidats_dcat_ap.yaml?ref_type=heads
 id: https://w3id.org/nfdi-de/dcat-ap-plus
-version: 0.1.0rc5.post4.dev0+2398dbb7
+version: 0.1.0rc5.post5.dev0+173b4cd3
 imports:
 - linkml:types
 license: CC-BY 4.0
@@ -83,20 +83,17 @@ prefixes:
   skos:
     prefix_prefix: skos
     prefix_reference: http://www.w3.org/2004/02/skos/core#
-  vl:
-    prefix_prefix: vl
-    prefix_reference: https://purl.eu/ns/shacl#
-  iana:
-    prefix_prefix: iana
-    prefix_reference: https://www.iana.org/assignments/
+  iana.mediatype:
+    prefix_prefix: iana.mediatype
+    prefix_reference: https://www.iana.org/assignments/media-types/
   epos:
     prefix_prefix: epos
     prefix_reference: https://www.epos-eu.org/epos-dcat-ap#
   schema:
     prefix_prefix: schema
     prefix_reference: http://schema.org/
-  dcatap_plus:
-    prefix_prefix: dcatap_plus
+  dp:
+    prefix_prefix: dp
     prefix_reference: https://w3id.org/nfdi-de/dcat-ap-plus/
   BFO:
     prefix_prefix: BFO
@@ -113,19 +110,16 @@ prefixes:
   NCIT:
     prefix_prefix: NCIT
     prefix_reference: http://purl.obolibrary.org/obo/NCIT_
-  SOSA:
-    prefix_prefix: SOSA
+  sosa:
+    prefix_prefix: sosa
     prefix_reference: http://www.w3.org/ns/sosa/
-  AFE:
-    prefix_prefix: AFE
+  allotrope.equipment:
+    prefix_prefix: allotrope.equipment
     prefix_reference: http://purl.allotrope.org/ontologies/equipment#AFE_
   qudt:
     prefix_prefix: qudt
     prefix_reference: http://qudt.org/schema/qudt/
-  ex:
-    prefix_prefix: ex
-    prefix_reference: http://example.org/
-default_prefix: dcatap_plus
+default_prefix: dp
 default_range: string
 subsets:
   domain_agnostic_core:
@@ -502,7 +496,7 @@ enums:
     name: TopLevelMediaTypes
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/TopLevelMediaTypes
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus
-    enum_uri: iana:top-level-media-types
+    enum_uri: https://www.iana.org/assignments/top-level-media-types
     permissible_values:
       application:
         text: application
@@ -1271,7 +1265,7 @@ slots:
     in_subset:
     - domain_agnostic_core
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus
-    slot_uri: dcatap_plus:id
+    slot_uri: dp:id
     identifier: true
     owner: Resource
     domain_of:
@@ -6260,7 +6254,7 @@ classes:
         name: type
         range: DefinedTerm
         inlined: true
-    class_uri: dcatap_plus:ClassifierMixin
+    class_uri: dp:ClassifierMixin
   Concept:
     name: Concept
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/Concept
@@ -7926,7 +7920,7 @@ classes:
     slots:
     - title
     - description
-    class_uri: dcatap_plus:SupportiveEntity
+    class_uri: dp:SupportiveEntity
   Surrounding:
     name: Surrounding
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/Surrounding
@@ -7959,6 +7953,6 @@ classes:
     class_uri: time:Instant
 metamodel_version: 1.12.0
 source_file: dcat_ap_plus.yaml
-source_file_date: '2026-12-01T08:09:42'
-source_file_size: 86854
+source_file_date: '2026-12-27T14:47:26'
+source_file_size: 86844
 
