@@ -186,7 +186,7 @@ DCAT-AP+ introduces `AgenticEntity` (aligned to `prov:Agent`) as the range of `c
 Device:
   is_a: AgenticEntity
   class_uri: prov:Agent              # SHACL target = prov:Agent
-  # exact_mappings: OBI:0000968, epos:Equipment, NCIT:C62103, SIO:000956, AFE:0000354
+  # exact_mappings: OBI:0000968, epos:Equipment, NCIT:C62103, SIO:000956, allotrope.equipment:0000354
   # A physical instrument (spectrometer, reactor, sensor, ...)
 
 Software:

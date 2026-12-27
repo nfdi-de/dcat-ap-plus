@@ -40,7 +40,7 @@ PREFIX_MAP = {
     'rdfs': 'http://www.w3.org/2000/01/rdf-schema#',
     'sh': 'http://www.w3.org/ns/shacl#',
     'skos': 'http://www.w3.org/2004/02/skos/core#',
-    'iana.mediatype': 'https://www.iana.org/assignments/',
+    'iana.mediatype': 'https://www.iana.org/assignments/media-types/',
     'epos': 'https://www.epos-eu.org/epos-dcat-ap#',
     'schema': 'https://schema.org/'}
 
@@ -409,7 +409,7 @@ def parse_dcat_ap_shacl_shapes(builder):
                                          'multipart',
                                          'text',
                                          'video'],
-                                    'enum_uri': 'iana:top-level-media-types'}}
+                                    'enum_uri': 'https://www.iana.org/assignments/top-level-media-types'}}
     for enum, attributes in enums.items():
         builder.add_enum(EnumDefinition(name=enum,
                                         enum_uri=attributes.get('enum_uri'),
@@ -1007,9 +1007,9 @@ def build_dcatap_plus():
     builder = SchemaBuilder(name="dcat-ap-plus")
     builder.schema.id = 'https://w3id.org/nfdi-de/dcat-ap-plus'
     builder.schema.description = DESCRIPTION2
-    builder.schema.default_prefix = 'dcatap_plus'
+    builder.schema.default_prefix = 'dp'
     builder.schema.prefixes = PREFIX_MAP
-    builder.schema.prefixes['dcatap_plus']='https://w3id.org/nfdi-de/dcat-ap-plus/'
+    builder.schema.prefixes['dp']='https://w3id.org/nfdi-de/dcat-ap-plus/'
     builder.schema.prefixes['BFO']='http://purl.obolibrary.org/obo/BFO_'
     builder.schema.prefixes['OBI']='http://purl.obolibrary.org/obo/OBI_'
     builder.schema.prefixes['IAO'] = 'http://purl.obolibrary.org/obo/IAO_'
@@ -1123,7 +1123,6 @@ def main():
     dump_schema(build_dcatap_plus(),filename='dcat_ap_plus.yaml')
     # 4. Ensure the environment is up-to-date with Git tags/commits for the dynamic version tags
     ensure_synced()
-
 
 
 if __name__ == '__main__':
