@@ -113,6 +113,10 @@ extend-exclude = [
 ]
 
 [tool.uv]
+# Rebuild the package metadata when commits or tags change, so that the
+# dynamically computed version does not go stale.
+cache-keys = [{ file = "pyproject.toml" }, { git = { commit = true, tags = true } }]
+
 # Every patched soupsieve release (>=2.8.4, pulled in by beautifulsoup4 via
 # nbconvert / mkdocs-mermaid2-plugin) requires Python >=3.11.5. Without this,
 # uv forks the lock and falls back to beautifulsoup4 4.6.3 (2018) on
